@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crystal's Spa &amp; Salon — Ithaca, NY</title>
+<meta name="description" content="Crystal's Spa & Salon in Ithaca, NY — hair, facials, massage, nails, waxing and makeup. Call (607) 257-3334 to book.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --sage:#7d8b74; --sage-dark:#57624f; --cream:#faf7f2; --sand:#efe8dc;
+    --ink:#2e332b; --mut:#6d7268; --gold:#b08d57; --line:#e3dccd;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Inter',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65}
+  .serif{font-family:'Cormorant Garamond',Georgia,serif}
+
+  .topbar{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 24px;background:var(--cream);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+  .brand{font-family:'Cormorant Garamond',Georgia,serif;font-size:24px;font-weight:600;letter-spacing:.4px;color:var(--ink);text-decoration:none}
+  .brand span{color:var(--sage-dark)}
+  .callbtn{background:var(--sage-dark);color:#fff;text-decoration:none;font-weight:600;font-size:14.5px;padding:10px 20px;border-radius:999px;white-space:nowrap}
+  .callbtn:hover{background:var(--sage)}
+
+  .hero{text-align:center;padding:76px 22px 70px;background:linear-gradient(180deg,#f3eee3 0%,var(--cream) 100%)}
+  .hero .town{letter-spacing:3.5px;font-size:12.5px;font-weight:600;color:var(--gold);text-transform:uppercase;margin-bottom:16px}
+  .hero h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(42px,7vw,64px);line-height:1.08;margin-bottom:18px}
+  .hero h1 em{font-style:italic;color:var(--sage-dark)}
+  .hero p{max-width:560px;margin:0 auto 14px;color:var(--mut);font-size:17.5px}
+  .rating{display:inline-block;margin:10px 0 30px;font-size:15px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 18px}
+  .rating b{color:var(--gold)}
+  .hero .cta{display:inline-block;background:var(--sage-dark);color:#fff;text-decoration:none;font-weight:600;font-size:16.5px;padding:15px 36px;border-radius:999px}
+  .hero .cta:hover{background:var(--sage)}
+
+  .section{max-width:1020px;margin:0 auto;padding:64px 22px 6px}
+  .section h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(32px,4.5vw,42px);text-align:center;margin-bottom:8px}
+  .section .lede{text-align:center;color:var(--mut);max-width:520px;margin:0 auto 36px}
+  .rule{width:52px;height:2px;background:var(--gold);margin:12px auto 0;border-radius:2px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px 26px}
+  .card h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:24px;font-weight:600;margin-bottom:8px;color:var(--sage-dark)}
+  .card p{color:var(--mut);font-size:15.5px}
+
+  .about{background:var(--sand);margin-top:64px;padding:58px 22px}
+  .about .inner{max-width:720px;margin:0 auto;text-align:center}
+  .about h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(30px,4.5vw,38px);margin-bottom:16px}
+  .about p{color:#4c5147;font-size:16.5px;margin-bottom:14px}
+  .about p:last-child{margin-bottom:0}
+
+  .visit{max-width:1020px;margin:0 auto;padding:64px 22px 74px}
+  .visitgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:36px}
+  .vcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;text-align:center}
+  .vcard .k{letter-spacing:2.5px;font-size:12px;font-weight:700;color:var(--gold);text-transform:uppercase;margin-bottom:10px}
+  .vcard p{font-size:16.5px}
+  .vcard a{color:var(--sage-dark);font-weight:600;text-decoration:none}
+  .bookrow{text-align:center;margin-top:34px}
+  .bookrow a{display:inline-block;background:var(--sage-dark);color:#fff;text-decoration:none;font-weight:600;font-size:16.5px;padding:15px 36px;border-radius:999px}
+  .bookrow a:hover{background:var(--sage)}
+
+  footer{background:var(--ink);color:#b9beb2;text-align:center;padding:28px 22px 34px;font-size:13.5px}
+  footer .fname{font-family:'Cormorant Garamond',Georgia,serif;font-size:19px;color:#fff;margin-bottom:4px}
+  footer .demo{margin-top:10px;font-size:12px;color:#8b9084}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <a class="brand" href="#top">Crystal&rsquo;s <span>Spa &amp; Salon</span></a>
+  <a class="callbtn" href="tel:+16072573334">Call to Book</a>
+</div>
+
+<div class="hero" id="top">
+  <div class="town">Ithaca, New York</div>
+  <h1>A home away from home<br>for <em>hair, skin &amp; nails</em></h1>
+  <p>From the moment you call to the moment you leave, the goal at Crystal&rsquo;s is simple: you feel welcome, and you feel like family.</p>
+  <div><span class="rating"><b>★ 4.7</b> · 52 Google reviews</span></div>
+  <a class="cta" href="tel:+16072573334">Call (607) 257-3334 to Book</a>
+</div>
+
+<div class="section">
+  <h2>Services</h2>
+  <div class="rule"></div>
+  <p class="lede">Everything under one roof — call and we&rsquo;ll help you plan your visit.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Hair</h3>
+      <p>Salon services including keratin hair therapy, hair extensions, and feather extensions.</p>
+    </div>
+    <div class="card">
+      <h3>Facials &amp; Skin</h3>
+      <p>Facial treatments, including Hydrafacial, tailored to your skin.</p>
+    </div>
+    <div class="card">
+      <h3>Massage &amp; Body</h3>
+      <p>Body massage and body scrubs to unwind and reset.</p>
+    </div>
+    <div class="card">
+      <h3>Nails</h3>
+      <p>Nail services for hands that look as good as they feel.</p>
+    </div>
+    <div class="card">
+      <h3>Waxing</h3>
+      <p>Waxing services for smooth, clean results.</p>
+    </div>
+    <div class="card">
+      <h3>Makeup &amp; Occasions</h3>
+      <p>Makeup application, bridal updos, and spa packages for your big day — or any day.</p>
+    </div>
+  </div>
+</div>
+
+<div class="about">
+  <div class="inner">
+    <h2>Beautiful, inside and out</h2>
+    <p>Crystal&rsquo;s believes everyone is beautiful from the inside out — and loves helping you express your individuality.</p>
+    <p>The salon gives back to Ithaca year after year, supporting the Special Olympics, local schools, the chamber orchestra, and community events like the Polar Plunge.</p>
+  </div>
+</div>
+
+<div class="visit">
+  <h2 class="serif" style="font-weight:500;font-size:clamp(32px,4.5vw,42px);text-align:center">Visit us</h2>
+  <div class="rule"></div>
+  <div class="visitgrid">
+    <div class="vcard">
+      <div class="k">Find us</div>
+      <p>2416 N Triphammer Rd<br>Ithaca, NY 14850</p>
+    </div>
+    <div class="vcard">
+      <div class="k">Hours</div>
+      <p>Tuesday – Friday<br>9:00 AM – 5:30 PM</p>
+    </div>
+    <div class="vcard">
+      <div class="k">Book</div>
+      <p><a href="tel:+16072573334">(607) 257-3334</a></p>
+    </div>
+  </div>
+  <div class="bookrow"><a href="tel:+16072573334">Call to Book Your Appointment</a></div>
+</div>
+
+<footer>
+  <div class="fname">Crystal&rsquo;s Spa &amp; Salon</div>
+  <div>Ithaca, NY</div>
+  <div class="demo">Homepage concept created for Crystal&rsquo;s Spa &amp; Salon — not the business&rsquo;s official website.</div>
+</footer>
+
+</body>
+</html>
